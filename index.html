@@ -2,6 +2,7 @@
 <html lang="kk">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Информатика семинары — шақыру</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,12 +12,8 @@
 :root{
   --bg:#f4f8ff; --bg2:#e6f0ff; --ink:#0d1b3e; --muted:#51628a; --blue:#2f6bff; --cyan:#12bfd3;
   --card:#ffffff; --line:#d3e1fb; --shadow:rgba(47,107,255,.14);
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light; box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0b1430; --bg2:#101c40; --ink:#eef3ff; --muted:#9db0dd; --blue:#6f98ff; --cyan:#3ad6e8;
-  --card:#12204a; --line:#2a3d73; --shadow:rgba(0,0,0,.35);}}
-:root[data-theme="dark"]{--bg:#0b1430; --bg2:#101c40; --ink:#eef3ff; --muted:#9db0dd; --blue:#6f98ff; --cyan:#3ad6e8; --card:#12204a; --line:#2a3d73; --shadow:rgba(0,0,0,.35);}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 20px/1.6 "Manrope",system-ui,sans-serif;overflow-x:hidden}
